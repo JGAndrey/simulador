@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulado de História — 6º ano</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui;background:#0b1721;color:#f2f8ff}*{box-sizing:border-box}body{margin:0;padding:clamp(12px,4vw,32px)}main{max-width:640px;margin:auto;padding:clamp(16px,5vw,32px);background:#142736;border:1px solid #38576c;border-radius:20px}h1{font-size:1.45rem;margin:0 0 10px}h2{font-size:1.35rem;line-height:1.35}p{line-height:1.5}progress{width:100%;accent-color:#58d6ad}header p,#position{color:#bfd4e3}button{font:inherit;font-weight:650;color:inherit;background:#1c374a;border:1px solid #537389;border-radius:12px;padding:12px;min-height:48px;cursor:pointer}button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:3px solid #fff;outline-offset:3px}#options{display:grid;gap:8px}#options button{text-align:left}button[aria-pressed=true]{background:#244c64;border-color:#8fd9ff;box-shadow:inset 0 0 0 1px #8fd9ff}.controls{display:flex;gap:8px;justify-content:space-between;margin-top:18px}.primary{background:#9fe5d7;color:#102e32;border-color:#9fe5d7}article{border-top:1px solid #537389;padding:8px 0}article p{margin:8px 0}.correct{color:#9fe5d7}.wrong{color:#ffb9a1}
+</style>
+<main>
+<header><h1>Simulado de História</h1><p>6º ano · Toque numa resposta e depois em Próxima.</p><span id="count" aria-live="polite"></span><progress id="bar" aria-label="Progresso"></progress></header>
+<section id="quiz"><p id="position"></p><h2 id="prompt" tabindex="-1"></h2><div id="options" role="group" aria-labelledby="prompt"></div><div class="controls"><button id="prev">Anterior</button><button class="primary" id="next">Próxima</button></div></section>
+<section id="result" hidden></section>
+</main>
+<script>
+const questions = [
+  [
+    "Colonato",
+    "Júlia cultivava a terra de um proprietário e entregava parte da colheita. Como se chamava essa forma de trabalho no fim do Império Romano?",
+    [
+      "Comércio",
+      "Colonato",
+      "Artesanato",
+      "Vassalagem"
+    ],
+    1,
+    "No colonato, o trabalhador rural cultivava terras de outra pessoa e cumpria obrigações com o proprietário."
+  ],
+  [
+    "Crise romana",
+    "Quais problemas ajudaram a enfraquecer o Império Romano?",
+    [
+      "Dificuldades econômicas, disputas pelo poder e pressões nas fronteiras",
+      "Festivais de teatro e Jogos Olímpicos",
+      "A construção de castelos medievais",
+      "A fundação da cidade de Atenas"
+    ],
+    0,
+    "As disputas dificultavam o governo, e a defesa das fronteiras exigia recursos em um período de dificuldades econômicas."
+  ],
+  [
+    "Cristianismo",
+    "Qual acontecimento veio primeiro?",
+    [
+      "Queda do Império Romano do Ocidente",
+      "Permissão do culto cristão no século IV",
+      "Surgimento do cristianismo no Império Romano"
+    ],
+    2,
+    "O cristianismo surgiu durante o Império. Seu culto foi permitido no século IV e o Império Romano do Ocidente caiu em 476."
+  ],
+  [
+    "Vikings",
+    "Um povo da Escandinávia navegava para comerciar, atacar e estabelecer povoados. Quem era esse povo?",
+    [
+      "Romanos",
+      "Atenienses",
+      "Francos",
+      "Vikings"
+    ],
+    3,
+    "Os vikings eram navegantes vindos da Escandinávia."
+  ],
+  [
+    "Expansão muçulmana",
+    "A expansão dos governos muçulmanos ficou restrita à Península Arábica.",
+    [
+      "Verdadeiro",
+      "Falso"
+    ],
+    1,
+    "A expansão alcançou outras regiões, como o norte da África e parte da Península Ibérica."
+  ],
+  [
+    "Mosteiros medievais",
+    "Copiar manuscritos à mão ajudou a preservar textos na Idade Média.",
+    [
+      "Verdadeiro",
+      "Falso"
+    ],
+    0,
+    "Em muitos mosteiros, monges fizeram cópias que permitiram que textos chegassem às gerações seguintes."
+  ],
+  [
+    "Democracia ateniense",
+    "Por que a democracia ateniense era chamada de direta?",
+    [
+      "Todo morador podia votar",
+      "Os cidadãos votavam pessoalmente na assembleia",
+      "Somente o rei votava",
+      "Os cidadãos votavam por meio de representantes"
+    ],
+    1,
+    "Os cidadãos participavam da assembleia e votavam pessoalmente."
+  ],
+  [
+    "Cidadania em Atenas",
+    "Quem podia votar na assembleia de Atenas?",
+    [
+      "Todos os moradores adultos",
+      "Todos os estrangeiros residentes",
+      "Homens adultos com cidadania ateniense",
+      "Todas as mulheres atenienses"
+    ],
+    2,
+    "A votação era limitada aos homens adultos com cidadania ateniense. Mulheres, estrangeiros residentes e pessoas escravizadas ficavam de fora."
+  ],
+  [
+    "Legados da Grécia e de Roma",
+    "Qual alternativa combina corretamente um legado grego e um romano?",
+    [
+      "Teatros gregos recebiam peças e aquedutos romanos levavam água",
+      "Teatros gregos levavam água e aquedutos romanos recebiam peças",
+      "Os Jogos Olímpicos nasceram em Roma e os aquedutos eram pistas de corrida",
+      "As estradas romanas serviam apenas para apresentações de teatro"
+    ],
+    0,
+    "Os teatros gregos recebiam tragédias e comédias. Os aquedutos romanos levavam água para abastecer cidades."
+  ],
+  [
+    "Servidão e vassalagem",
+    "Clara trabalha na terra de um senhor e entrega parte da colheita. André, um nobre, promete apoio militar a outro nobre em troca de proteção. O que cada situação representa?",
+    [
+      "Clara: vassalagem. André: servidão.",
+      "Os dois são exemplos de servidão.",
+      "Os dois são exemplos de vassalagem.",
+      "Clara: servidão. André: vassalagem."
+    ],
+    3,
+    "A servidão envolvia obrigações ligadas ao trabalho na terra. A vassalagem envolvia compromissos de lealdade, apoio e proteção entre nobres."
+  ]
+];
+const el = id => document.getElementById(id);
+const answers = Array(questions.length).fill(null);
+let index = 0;
+
+function updateProgress() {
+  const answered = answers.filter(answer => answer !== null).length;
+  el('count').textContent = answered + ' de ' + questions.length + ' respondidas';
+  el('bar').value = answered;
+  el('next').disabled = answers[index] === null;
+}
+
+function render(focus = true) {
+  const [topic, prompt, options] = questions[index];
+  el('position').textContent = 'Questão ' + (index + 1) + ' de ' + questions.length + ' · ' + topic;
+  el('prompt').textContent = prompt;
+  const buttons = options.map((option, choice) => {
+    const button = document.createElement('button');
+    button.textContent = options.length === 2 ? option : 'ABCD'[choice] + ') ' + option;
+    button.setAttribute('aria-pressed', String(answers[index] === choice));
+    button.onclick = () => {
+      answers[index] = choice;
+      buttons.forEach((item, position) => item.setAttribute('aria-pressed', String(position === choice)));
+      updateProgress();
+    };
+    return button;
+  });
+  el('options').replaceChildren(...buttons);
+  el('prev').disabled = index === 0;
+  el('next').textContent = index === questions.length - 1 ? 'Ver correção' : 'Próxima';
+  updateProgress();
+  if (focus) el('prompt').focus();
+}
+
+function showResults() {
+  const score = questions.filter((question, position) => answers[position] === question[3]).length;
+  el('quiz').hidden = true;
+  const result = el('result');
+  result.hidden = false;
+  result.innerHTML = '<h2 tabindex="-1">Você acertou ' + score + ' de ' + questions.length + '</h2>' +
+    questions.map(([topic, prompt, options, correct, explanation], position) => {
+      const right = answers[position] === correct;
+      return '<article><h3 class="' + (right ? 'correct' : 'wrong') + '">' +
+        (position + 1) + '. ' + topic + ' · ' + (right ? 'Certa' : 'Errada') +
+        '</h3>' + (right ? '' : '<p><strong>Sua resposta</strong> — ' + options[answers[position]] + '</p>') +
+        '<p><strong>Resposta correta</strong> — ' + options[correct] + '</p><p>' + explanation + '</p></article>';
+    }).join('') + '<button class="primary" id="restart">Refazer simulado</button>';
+  result.querySelector('h2').focus();
+  el('restart').onclick = () => {
+    answers.fill(null);
+    index = 0;
+    result.hidden = true;
+    el('quiz').hidden = false;
+    render();
+  };
+}
+
+el('bar').max = questions.length;
+el('prev').onclick = () => { index--; render(); };
+el('next').onclick = () => {
+  if (answers[index] === null) return;
+  if (index === questions.length - 1) showResults();
+  else { index++; render(); }
+};
+render(false);
+</script>
+</html>
