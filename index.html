@@ -2,11 +2,11 @@
 <html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Simulado de História — 6º ano</title>
 <style>
-:root{color-scheme:dark;font-family:system-ui;background:#0b1721;color:#f2f8ff}*{box-sizing:border-box}body{margin:0;padding:clamp(12px,4vw,32px)}main{max-width:640px;margin:auto;padding:clamp(16px,5vw,32px);background:#142736;border:1px solid #38576c;border-radius:20px}h1{font-size:1.45rem;margin:0 0 10px}h2{font-size:1.35rem;line-height:1.35}p{line-height:1.5}progress{width:100%;accent-color:#58d6ad}header p,#position{color:#bfd4e3}button{font:inherit;font-weight:650;color:inherit;background:#1c374a;border:1px solid #537389;border-radius:12px;padding:12px;min-height:48px;cursor:pointer}button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:3px solid #fff;outline-offset:3px}#options{display:grid;gap:8px}#options button{text-align:left}button[aria-pressed=true]{background:#244c64;border-color:#8fd9ff;box-shadow:inset 0 0 0 1px #8fd9ff}.controls{display:flex;gap:8px;justify-content:space-between;margin-top:18px}.primary{background:#9fe5d7;color:#102e32;border-color:#9fe5d7}article{border-top:1px solid #537389;padding:8px 0}article p{margin:8px 0}.correct{color:#9fe5d7}.wrong{color:#ffb9a1}
+:root{color-scheme:dark;font-family:system-ui;background:#0b1721;color:#f2f8ff}*{box-sizing:border-box}body{margin:0;padding:clamp(12px,4vw,32px)}main{max-width:640px;margin:auto;padding:clamp(16px,5vw,32px);background:#142736;border:1px solid #38576c;border-radius:20px}h1{font-size:1.45rem;margin:0 0 10px}h2{font-size:1.35rem;line-height:1.35}p{line-height:1.5}progress{width:100%;accent-color:#58d6ad}header p,#position{color:#bfd4e3}button{font:inherit;font-weight:650;color:inherit;background:#1c374a;border:1px solid #537389;border-radius:12px;padding:12px;min-height:48px;cursor:pointer}button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:3px solid #fff;outline-offset:3px}#options{display:grid;gap:8px}#options button{text-align:left}button[aria-pressed=true]{background:#244c64;border-color:#8fd9ff;box-shadow:inset 0 0 0 1px #8fd9ff}.controls{display:flex;gap:8px;justify-content:flex-end;margin-top:18px}.primary{background:#9fe5d7;color:#102e32;border-color:#9fe5d7}article{border-top:1px solid #537389;padding:8px 0}article p{margin:8px 0}.correct{color:#9fe5d7}.wrong{color:#ffb9a1}
 </style>
 <main>
 <header><h1>Simulado de História</h1><p>6º ano · Toque numa resposta e depois em Próxima.</p><span id="count" aria-live="polite"></span><progress id="bar" aria-label="Progresso"></progress></header>
-<section id="quiz"><p id="position"></p><h2 id="prompt" tabindex="-1"></h2><div id="options" role="group" aria-labelledby="prompt"></div><div class="controls"><button id="prev">Anterior</button><button class="primary" id="next">Próxima</button></div></section>
+<section id="quiz"><p id="position"></p><h2 id="prompt" tabindex="-1"></h2><div id="options" role="group" aria-labelledby="prompt"></div><div class="controls"><button class="primary" id="next">Próxima</button></div></section>
 <section id="result" hidden></section>
 </main>
 <script>
@@ -154,7 +154,6 @@ function render(focus = true) {
     return button;
   });
   el('options').replaceChildren(...buttons);
-  el('prev').disabled = index === 0;
   el('next').textContent = index === questions.length - 1 ? 'Ver correção' : 'Próxima';
   updateProgress();
   if (focus) el('prompt').focus();
@@ -184,7 +183,6 @@ function showResults() {
 }
 
 el('bar').max = questions.length;
-el('prev').onclick = () => { index--; render(); };
 el('next').onclick = () => {
   if (answers[index] === null) return;
   if (index === questions.length - 1) showResults();
