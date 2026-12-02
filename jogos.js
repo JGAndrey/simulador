@@ -4,9 +4,22 @@ const stations = [
   { id: "properties", x: 0, y: 4, icon: "🧪", title: "Propriedades da matéria" },
   { id: "molecules", x: 6, y: 4, icon: "⚛️", title: "Oficina de moléculas" },
   { id: "mixtures", x: 3, y: 2, icon: "🥤", title: "Bancada de misturas" },
+  { id: "heat", x: 0, y: 2, icon: "🌡️", title: "Calor e densidade" },
+  { id: "separation", x: 3, y: 4, icon: "🧲", title: "Central de separação" },
   { id: "reactions", x: 6, y: 2, icon: "🔍", title: "Detetive das reações" }
 ];
 const challenges = {
+  heat: [
+    ["A estação recebeu um bloco de 20 g e 40 cm³. O que acontece na água?", ["Afunda, pois tem 2 g/cm³", "Flutua, pois tem 0,5 g/cm³", "Afunda, pois tem 60 g/cm³"], 1, "Divida 20 por 40. A densidade é menor que a da água."],
+    ["O gelo derreteu e resfriou o recipiente. O que aconteceu na fusão?", ["O gelo absorveu calor", "O gelo liberou calor", "O gelo virou outra substância"], 0, "Na fusão, a água no estado sólido absorve calor."],
+    ["O vapor encontrou uma tampa fria e formou gotas. Qual processo ocorreu?", ["Fusão", "Ebulição", "Condensação"], 2, "O vapor liberou calor e passou ao estado líquido."]
+  ],
+  separation: [
+    ["Sua carga tem areia, sal e pequenos fragmentos de ferro. Qual ferramenta retira primeiro o ferro?", ["Filtro de papel", "Ímã", "Condensador"], 1, "O ferro é atraído pelo ímã. A areia e o sal ficam na bancada."],
+    ["Agora só restaram areia e sal. Como dissolver apenas o sal?", ["Adicionar água", "Ventilar a bancada", "Deixar a mistura seca em repouso"], 0, "O sal se dissolve na água, enquanto a areia permanece sólida."],
+    ["A mistura agora tem areia em suspensão na água salgada. Como recuperar a areia?", ["Catação", "Separação magnética", "Filtração"], 2, "O filtro retém a areia. A água com sal dissolvido passa."],
+    ["O objetivo final é entregar cristais de sal. O que fazer com a água salgada?", ["Passar por uma peneira", "Evaporar a água para cristalizar o sal", "Resfriar o vapor para recolher água"], 1, "Na evaporação, a água sai da solução. À medida que ela se concentra, podem se formar cristais de sal."]
+  ],
   states: [
     ["Em qual estado está um cubo de gelo?", ["Sólido", "Líquido", "Gasoso"], 0, "O gelo conserva sua forma."],
     ["E o suco servido em um copo?", ["Sólido", "Gasoso", "Líquido"], 2, "O suco toma a forma do copo."],
@@ -43,9 +56,11 @@ const keyDirections = { ArrowLeft: "left", ArrowRight: "right", ArrowUp: "up", A
 const map = document.querySelector("#map");
 const mission = document.querySelector("#mission");
 const progress = document.querySelector("#progress");
+// Keep the original storage key so completed missions remain available after the update.
+const progressKey = "estacao-ciencias-cap8-missoes";
 const completed = new Set();
 try {
-  const saved = JSON.parse(localStorage.getItem("estacao-ciencias-cap8-missoes") || "[]");
+  const saved = JSON.parse(localStorage.getItem(progressKey) || "[]");
   if (Array.isArray(saved)) stations.filter(({ id }) => saved.includes(id)).forEach(({ id }) => completed.add(id));
 } catch {}
 
@@ -114,7 +129,7 @@ function renderMission() {
   mission.replaceChildren(title);
   if (round === steps.length) {
     completed.add(station.id);
-    try { localStorage.setItem("estacao-ciencias-cap8-missoes", JSON.stringify([...completed])); } catch {}
+    try { localStorage.setItem(progressKey, JSON.stringify([...completed])); } catch {}
     renderMap();
     mission.append(node("p", completed.size === stations.length ? "Você completou todas as missões! Experimente o simulado de Ciências." : "Missão concluída! Volte ao mapa para explorar outra estação."));
     if (completed.size === stations.length) {

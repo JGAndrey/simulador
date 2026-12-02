@@ -47,7 +47,7 @@ summary { cursor: pointer; padding: 8px 0; font-weight: 750; }
 details details { margin-left: 12px; }
 .quiz-options { display: grid; gap: 8px; margin-block: 12px; }
 .quiz-options button { justify-content: flex-start; text-align: left; }
-.quiz-options [aria-pressed="true"] { background: var(--mint); color: #122d27; }
+[data-quiz][aria-pressed="true"], .quiz-options [aria-pressed="true"] { background: var(--mint); color: #122d27; }
 progress { width: 100%; accent-color: var(--mint); }
 #map {
   display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px;
