@@ -10,7 +10,15 @@ const questions = [
   ["Em qual escala se estuda uma molécula de água?", ["Submicroscópica", "Macroscópica", "Microscópica observável com microscópio óptico comum"], 0, "Moléculas são pequenas demais para um microscópio óptico comum."],
   ["Qual a composição de uma molécula de CO₂?", ["Dois carbonos e um oxigênio", "Um carbono e dois oxigênios", "Dois carbonos e dois oxigênios"], 1, "O ₂ acompanha apenas o O. C sem número indica um carbono."],
   ["Quantos átomos há ao todo em uma molécula de NH₃?", ["Dois", "Três", "Quatro"], 2, "Some um nitrogênio e três hidrogênios."],
-  ["Qual é o símbolo do cálcio?", ["Ca", "CA", "C"], 0, "Cálcio é Ca, com a segunda letra minúscula. C é carbono."]
+  ["Qual é o símbolo do cálcio?", ["Ca", "CA", "C"], 0, "Cálcio é Ca, com a segunda letra minúscula. C é carbono."],
+  ["Qual é uma substância simples?", ["CO₂", "N₂", "HCl"], 1, "N₂ tem dois átomos do mesmo elemento, o nitrogênio."],
+  ["O que descreve uma amostra de água que contém apenas H₂O?", ["Mistura de gases", "Substância simples", "Substância pura composta"], 2, "A amostra tem uma única substância, formada por hidrogênio e oxigênio."],
+  ["Quantas fases aparecem em uma mistura de água e óleo em repouso?", ["Duas", "Uma", "Três"], 0, "As duas camadas de líquido são fases distintas."],
+  ["Em água com açúcar totalmente dissolvido, qual é o soluto?", ["Água", "Açúcar", "A solução toda"], 1, "O açúcar é o que foi dissolvido. A água é o solvente."],
+  ["Qual é um exemplo de mistura com fases líquida e gasosa?", ["Areia e sal secos", "Ar sem poeira", "Refrigerante com bolhas"], 2, "O refrigerante líquido e as bolhas de gás formam duas fases."],
+  ["Qual situação envolve formação de novas substâncias?", ["Ferro enferrujando", "Gelo derretendo", "Papel rasgado"], 0, "O ferro reage e forma os compostos presentes na ferrugem."],
+  ["Na equação HCl + NaOH → NaCl + H₂O, quais são os produtos?", ["HCl e NaOH", "NaCl e H₂O", "HCl e H₂O"], 1, "Os produtos aparecem depois da seta e são as substâncias formadas."],
+  ["Por que as bolhas na água fervendo não provam que ocorreu uma reação?", ["A água virou oxigênio", "As bolhas são sólidas", "As bolhas são vapor da própria água"], 2, "A água passa ao estado gasoso e mantém a composição H₂O."]
 ];
 
 const quiz = document.querySelector("#quiz");

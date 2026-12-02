@@ -2,7 +2,9 @@ const terrain = [".......", ".##.#..", ".......", "..#.#..", "......."];
 const stations = [
   { id: "states", x: 5, y: 0, icon: "🧊", title: "Estados físicos" },
   { id: "properties", x: 0, y: 4, icon: "🧪", title: "Propriedades da matéria" },
-  { id: "molecules", x: 6, y: 4, icon: "⚛️", title: "Oficina de moléculas" }
+  { id: "molecules", x: 6, y: 4, icon: "⚛️", title: "Oficina de moléculas" },
+  { id: "mixtures", x: 3, y: 2, icon: "🥤", title: "Bancada de misturas" },
+  { id: "reactions", x: 6, y: 2, icon: "🔍", title: "Detetive das reações" }
 ];
 const challenges = {
   states: [
@@ -10,6 +12,18 @@ const challenges = {
     ["E o suco servido em um copo?", ["Sólido", "Gasoso", "Líquido"], 2, "O suco toma a forma do copo."],
     ["E o ar que enche um balão?", ["Líquido", "Gasoso", "Sólido"], 1, "O ar se espalha pelo espaço dentro do balão."],
     ["Qual deles transporta energia e ilumina a sala?", ["Ar", "Luz", "Água"], 1, "A luz transporta energia. Ar e água são matéria."]
+  ],
+  mixtures: [
+    ["O balão contém apenas hélio (He). Como você classifica o conteúdo?", ["Substância simples", "Mistura homogênea", "Substância composta"], 0, "O hélio contém somente um elemento químico."],
+    ["O açúcar dissolveu completamente em água. Quantas fases há?", ["Duas", "Uma", "Três"], 1, "O açúcar está distribuído pela água e o sistema tem uma única fase."],
+    ["Você observa areia no fundo, água no meio e óleo por cima. Quantas fases aparecem?", ["Uma", "Duas", "Três"], 2, "Cada camada é uma fase distinta."],
+    ["Na água açucarada, quem é o solvente?", ["A água", "O açúcar", "O ar"], 0, "A água é o meio em que o açúcar se dissolve."]
+  ],
+  reactions: [
+    ["Gotas de orvalho se formam na grama. Qual mudança ocorreu?", ["Fusão", "Condensação", "Combustão"], 1, "O vapor de água passa ao estado líquido."],
+    ["Uma fruta apodrece. Como classificar o processo?", ["Físico", "Apenas uma mudança de estado", "Químico"], 2, "A decomposição envolve a formação de novas substâncias."],
+    ["Em 2H₂ + O₂ → 2H₂O, qual é a substância formada?", ["Água", "Hidrogênio", "Oxigênio"], 0, "A água aparece do lado dos produtos, depois da seta."],
+    ["Surgiram bolhas quando a água ferveu. O que elas indicam nesse caso?", ["Formação de gás carbônico", "Mudança física", "Formação de sal"], 1, "As bolhas são vapor da própria água."]
   ],
   properties: [
     ["Um objeto mergulha e desloca a água. O que isso demonstra?", ["Elasticidade", "Impenetrabilidade", "Divisibilidade"], 1, "O objeto passa a ocupar parte do espaço da água."],
