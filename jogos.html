@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laboratório em Blocos · Jogos</title>
+<link rel="stylesheet" href="./estacao.css">
+<script type="module" src="./jogos.js"></script>
+</head>
+<body>
+<main class="narrow">
+<nav class="top" aria-label="Navegação"><a class="button" href="./">Início</a><a class="button" href="./ciencias.html">Aulas de Ciências</a></nav>
+<header class="hero"><p class="tag">Jogos · Ciências</p><h1>Laboratório em Blocos</h1><p>Use as setas da tela ou do teclado. Caminhe até cada estação e complete as três missões.</p></header>
+<section class="panel" aria-label="Mapa do laboratório">
+<p id="progress" class="feedback" role="status"></p>
+<div id="map" aria-hidden="true"></div>
+<div class="actions directions" aria-label="Mover personagem">
+<button type="button" data-direction="left" aria-label="Mover para esquerda">←</button>
+<button type="button" data-direction="up" aria-label="Mover para cima">↑</button>
+<button type="button" data-direction="down" aria-label="Mover para baixo">↓</button>
+<button type="button" data-direction="right" aria-label="Mover para direita">→</button>
+</div>
+<p>🧊 Estados físicos · 🧪 Propriedades · ⚛️ Moléculas</p>
+<nav aria-label="Abrir missões diretamente">
+<button type="button" data-mission="states">Estados físicos</button>
+<button type="button" data-mission="properties">Propriedades</button>
+<button type="button" data-mission="molecules">Moléculas</button>
+</nav>
+</section>
+<section id="mission" class="panel" aria-label="Missão em andamento" hidden></section>
+</main>
+</body>
+</html>
