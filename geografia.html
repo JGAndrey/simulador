@@ -46,6 +46,27 @@
   <p>Como a Terra gira 360° em cerca de 24 horas, cada hora corresponde a 15° no modelo teórico. Os limites dos fusos oficiais podem acompanhar fronteiras. Em exercícios, compare os valores UTC: subtraia o fuso da origem e some o do destino. Se passar da meia-noite, ajuste a data.</p>
   <details><summary>Se em Belém (UTC−3) são 21h, que horas são numa cidade em UTC+1?</summary><p>Some 4 horas, pois (+1) − (−3) = 4. O resultado é 1h do dia seguinte.</p></details>
 </details>
+<details>
+  <summary>Zonas térmicas e estações no Brasil</summary>
+  <p>A zona tropical fica entre os trópicos e recebe luz mais direta durante boa parte do ano. As zonas temperadas ficam entre os trópicos e os círculos polares. Nelas, a temperatura e a duração do dia costumam variar mais entre verão e inverno. Nas zonas polares, os raios chegam mais inclinados e a duração do dia pode variar muito.</p>
+  <p>Em Belém e Salinópolis, perto do Equador, costuma ser mais fácil perceber a mudança nas chuvas do que na duração do dia. Em boa parte do Sul do Brasil, a diferença de temperatura entre verão e inverno é mais marcante.</p>
+  <details><summary>Por que a distância até o Sol não explica as estações?</summary><p>Os hemisférios estão praticamente à mesma distância do Sol, mas têm estações opostas. A inclinação do eixo e a translação explicam essa diferença de iluminação.</p></details>
+</details>
+<details>
+  <summary>Fusos do Brasil e Linha Internacional de Mudança de Data</summary>
+  <p>Greenwich é a referência de longitude 0°. Lugares mais a leste geralmente estão adiantados. O Brasil tem quatro fusos, de UTC−2 a UTC−5. Belém e Salinópolis usam UTC−3, Fernando de Noronha usa UTC−2, Manaus usa UTC−4 e Rio Branco usa UTC−5.</p>
+  <p>A Linha Internacional de Mudança de Data passa perto do meridiano de 180°. Ao cruzá-la rumo ao oeste, avance um dia. Rumo ao leste, volte um dia.</p>
+  <label for="hora-belem">Hora em Belém</label>
+  <input id="hora-belem" type="number" min="0" max="23" value="21" step="1">
+  <label for="destino">Destino</label>
+  <select id="destino">
+    <option value="-2">Fernando de Noronha (UTC−2)</option>
+    <option value="-4">Manaus (UTC−4)</option>
+    <option value="-5">Rio Branco (UTC−5)</option>
+    <option value="1">Cidade em UTC+1</option>
+  </select>
+  <p><output id="hora-destino" for="hora-belem destino" aria-live="polite"></output></p>
+</details>
 </section>
 <section class="panel" id="capitulo-9" aria-labelledby="titulo-9">
 <h2 id="titulo-9">Capítulo 9 · Dinâmicas do espaço geográfico</h2>
@@ -69,14 +90,32 @@
   <p>Ruas asfaltadas e calçadas reduzem a infiltração da água da chuva. Com drenagem insuficiente, isso pode agravar alagamentos. Áreas verdes e pisos permeáveis ajudam parte da água a entrar no solo. Saneamento, coleta de resíduos e proteção de córregos e manguezais ajudam a preservar a qualidade da água e os habitats.</p>
   <details><summary>Um bairro sofre com alagamentos depois de chuvas fortes. Que medidas podem ajudar?</summary><p>Criar áreas permeáveis, proteger as margens dos córregos e cuidar da drenagem e da coleta de resíduos.</p></details>
 </details>
+<details>
+  <summary>Setores da economia e sistemas de produção</summary>
+  <p>O setor primário produz ou extrai recursos, como na lavoura e na pesca. O secundário transforma matérias-primas na indústria e inclui a construção civil. O terciário reúne comércio e serviços. O cultivo de mandioca, a fabricação industrial de farinha e a venda na feira mostram como os três setores se conectam.</p>
+  <p>Um sistema extensivo costuma usar áreas maiores com menos investimento por hectare. Um sistema intensivo costuma concentrar mais recursos, tecnologia ou trabalho em uma área para elevar a produtividade. No campo, recuperar pastagens degradadas e manter o solo coberto ajuda a reduzir a pressão por novas áreas.</p>
+  <details><summary>Um trator é fabricado, vendido e depois usado na lavoura. Qual é o setor de cada etapa?</summary><p>Fabricação é setor secundário. Venda é terciário. O cultivo na lavoura é atividade do primário.</p></details>
+</details>
+<details>
+  <summary>Urbanização, rede urbana e conurbação</summary>
+  <p>Urbanização é o crescimento da proporção da população que vive nas cidades. A rede urbana é formada pelas ligações entre cidades, por onde circulam pessoas, mercadorias e informações. Na hierarquia urbana, cidades com serviços mais variados e especializados costumam influenciar um território maior.</p>
+  <p>Conurbação acontece quando áreas construídas de cidades vizinhas se encontram. A ideia de cidade global se refere à influência internacional, e a de megacidade à população, superior a 10 milhões no recorte apresentado pelo livro.</p>
+  <details><summary>Ir a outra cidade para fazer um exame médico é um exemplo de rede urbana ou de conurbação?</summary><p>É um fluxo da rede urbana. Para identificar conurbação, precisaríamos observar a união física das áreas construídas.</p></details>
+</details>
+<details>
+  <summary>Resíduos, ilha de calor e inversão térmica</summary>
+  <p>Lixões deixam resíduos expostos. Aterros controlados fazem algumas intervenções, com proteção mais limitada. Aterros sanitários são projetados para reduzir a contaminação do solo e da água e controlar gases e chorume. Separar recicláveis e compostar resíduos orgânicos reduz o volume de rejeitos.</p>
+  <p>Ilha de calor é a diferença de temperatura entre uma área urbana mais quente e outras áreas próximas. Árvores, parques e telhados verdes ajudam a amenizar o calor. Na inversão térmica, o ar frio junto ao chão fica sob uma camada mais quente, o que dificulta a dispersão de poluentes.</p>
+  <details><summary>Uma região ficou mais quente que o parque vizinho. Em outro dia, poluentes ficaram presos perto do chão. Qual fenômeno aparece em cada caso?</summary><p>No primeiro, ilha de calor. No segundo, inversão térmica, quando há uma camada quente acima do ar frio junto ao solo.</p></details>
+</details>
 </section>
 <section class="panel" id="simulado" aria-labelledby="titulo-simulado">
   <h2 id="titulo-simulado">Simulado de Geografia</h2>
   <p>Escolha um capítulo ou faça a revisão completa. Responda uma questão por vez e confira os comentários ao terminar.</p>
   <div class="actions" role="group" aria-label="Escolher conteúdo do simulado">
-    <button type="button" data-quiz="8" aria-pressed="false">Capítulo 8 · 9 questões</button>
-    <button type="button" data-quiz="9" aria-pressed="false">Capítulo 9 · 9 questões</button>
-    <button type="button" class="primary" data-quiz="mixed" aria-pressed="false">Revisão completa · 18 questões</button>
+    <button type="button" data-quiz="8" aria-pressed="false">Capítulo 8 · 10 questões</button>
+    <button type="button" data-quiz="9" aria-pressed="false">Capítulo 9 · 10 questões</button>
+    <button type="button" class="primary" data-quiz="mixed" aria-pressed="false">Revisão completa · 20 questões</button>
   </div>
   <div id="quiz"></div>
 </section>
@@ -85,371 +124,252 @@
 const quizModes = {
   "8": [
     [
-      "Qual movimento a Terra faz em torno do próprio eixo?",
+      "Ao anoitecer em Salinópolis, o que aconteceu com a posição da cidade em relação ao Sol?",
       [
-        "Rotação",
-        "Translação",
-        "Órbita da Lua"
-      ],
-      0,
-      "A rotação é o giro da Terra em torno do eixo que passa pelos polos."
-    ],
-    [
-      "Por que o dia dá lugar à noite em Salinópolis?",
-      [
-        "A rotação leva a cidade para o lado menos iluminado da Terra",
-        "A Terra dá uma volta completa ao redor do Sol a cada dia",
-        "A Lua cobre o Sol todas as noites"
-      ],
-      0,
-      "Ao girar, a Terra leva o lugar para o lado voltado para longe do Sol."
-    ],
-    [
-      "Quanto dura aproximadamente uma volta da Terra ao redor do Sol?",
-      [
-        "Um mês",
-        "Um ano",
-        "Um dia"
+        "A Terra se afastou do Sol.",
+        "A rotação levou a cidade para o lado voltado para longe do Sol.",
+        "A Lua passou entre a cidade e o Sol.",
+        "O eixo da Terra deixou de ser inclinado."
       ],
       1,
+      "Ao girar em torno do próprio eixo, a Terra alterna quais regiões ficam iluminadas."
+    ],
+    [
+      "Qual movimento dura aproximadamente um ano?",
+      [
+        "O giro da Terra em torno do eixo.",
+        "Uma volta da Lua em torno da Terra.",
+        "O deslocamento aparente do Sol ao longo de um dia.",
+        "Uma volta da Terra em torno do Sol."
+      ],
+      3,
       "A translação dura cerca de 365 dias e 6 horas."
     ],
     [
-      "O que explica a existência das estações do ano?",
+      "Por que os hemisférios podem ter estações opostas na mesma época do ano?",
       [
-        "A sombra da Lua durante a maior parte do ano",
-        "A inclinação do eixo da Terra combinada com a translação",
-        "O giro diário da Terra sozinho"
+        "A inclinação do eixo, junto com a translação, faz a luz atingir cada hemisfério de modo diferente.",
+        "Um hemisfério gira mais depressa do que o outro.",
+        "O Sol ilumina apenas um hemisfério durante seis meses.",
+        "A Terra muda o sentido da rotação em junho."
+      ],
+      0,
+      "Quando um hemisfério está inclinado em direção ao Sol, tende a receber raios mais diretos e a ter dias mais longos."
+    ],
+    [
+      "Em qual evento o dia e a noite têm duração aproximadamente igual?",
+      [
+        "Solstício de verão.",
+        "Solstício de inverno.",
+        "Equinócio.",
+        "Periélio."
+      ],
+      2,
+      "Os equinócios marcam o início astronômico da primavera e do outono."
+    ],
+    [
+      "Em qual zona térmica fica Belém, que está próxima da Linha do Equador?",
+      [
+        "Polar Sul.",
+        "Tropical.",
+        "Temperada Sul.",
+        "Temperada Norte."
       ],
       1,
-      "A inclinação e a translação mudam o ângulo dos raios solares e a duração da luz do dia em cada região ao longo do ano."
+      "A zona tropical fica entre os trópicos de Câncer e de Capricórnio."
     ],
     [
-      "Quando começa o verão astronômico no Hemisfério Sul, qual estação começa no Norte?",
+      "Perto do Equador, como em Belém, qual diferença costuma ser mais perceptível ao longo do ano?",
       [
-        "Verão",
-        "Primavera",
-        "Inverno"
+        "A alternância entre meses de neve e de calor.",
+        "A mudança de 12 horas na duração do dia.",
+        "A inversão do sentido em que a Terra gira.",
+        "A alternância entre períodos mais e menos chuvosos."
       ],
-      2,
-      "No mesmo solstício, o Norte recebe luz menos diretamente e tem dias mais curtos."
+      3,
+      "Em baixas latitudes, a duração do dia varia pouco. Em Belém, a variação das chuvas é mais perceptível."
     ],
     [
-      "Em qual evento dia e noite duram aproximadamente o mesmo tempo?",
+      "No modelo teórico, 360° de longitude divididos em 24 horas correspondem a quantos graus por hora?",
       [
-        "Solstício de verão",
-        "Solstício de inverno",
-        "Equinócio"
+        "15°.",
+        "12°.",
+        "24°.",
+        "30°."
       ],
-      2,
-      "No equinócio, dia e noite têm aproximadamente a mesma duração."
+      0,
+      "360 dividido por 24 é 15. Os limites oficiais dos fusos podem se ajustar a fronteiras."
     ],
     [
-      "Se a Terra gira 360° em cerca de 24 horas, quanto ela gira em uma hora no modelo escolar?",
+      "Um jogo começa às 16h em Belém (UTC−3). Que horas serão em Rio Branco (UTC−5) no mesmo instante?",
       [
-        "24°",
-        "30°",
-        "15°"
+        "18h.",
+        "15h.",
+        "14h.",
+        "11h."
       ],
       2,
-      "Divida 360 por 24. O resultado é 15 graus por hora."
+      "Rio Branco está duas horas atrás de Belém, pois −5 − (−3) = −2."
     ],
     [
-      "Em Belém (UTC−3) são 14h. Que horas são em uma cidade UTC−4 no mesmo instante?",
+      "Em Belém (UTC−3) são 22h de terça-feira. Em uma cidade UTC+1, que dia e hora são?",
       [
-        "18h",
-        "15h",
-        "13h"
+        "Quarta-feira, 2h.",
+        "Terça-feira, 18h.",
+        "Terça-feira, 23h.",
+        "Quarta-feira, 1h."
       ],
-      2,
-      "O destino está uma hora atrás, pois (−4) − (−3) = −1."
+      0,
+      "O destino está quatro horas adiantado. Somar quatro horas a 22h leva às 2h do dia seguinte."
     ],
     [
-      "São 23h em Belém (UTC−3). Que horas são num lugar em UTC+1?",
+      "Perto de qual longitude fica a maior parte da Linha Internacional de Mudança de Data?",
       [
-        "19h do mesmo dia",
-        "0h do dia seguinte",
-        "3h do dia seguinte"
+        "0°, no meridiano de Greenwich.",
+        "15° leste.",
+        "90° oeste.",
+        "180°, perto do antimeridiano de Greenwich."
       ],
-      2,
-      "A diferença é de quatro horas. Ao somar quatro horas a 23h, o relógio passa pela meia-noite."
+      3,
+      "A linha acompanha aproximadamente o antimeridiano e faz desvios para acomodar territórios."
     ]
   ],
   "9": [
     [
-      "Qual situação mostra o trabalho transformando o espaço geográfico?",
+      "Uma ponte passa a ligar duas comunidades separadas por um rio. Como o trabalho mudou o espaço geográfico?",
       [
-        "Uma comunidade constrói um mercado junto ao porto",
-        "O Sol ilumina as ruas pela manhã",
-        "A Lua muda de fase"
-      ],
-      0,
-      "A construção modifica a paisagem e a forma de circular e vender produtos."
-    ],
-    [
-      "Qual exemplo mostra uma relação entre campo e cidade?",
-      [
-        "Produtores rurais levam farinha a uma feira urbana",
-        "Todos os alimentos são produzidos nas cidades",
-        "O campo só usa o que produz"
-      ],
-      0,
-      "A produção rural abastece a feira, que conecta produtores e consumidores."
-    ],
-    [
-      "O que mostra que o campo tem atividades variadas?",
-      [
-        "A falta de circulação de pessoas",
-        "A presença de agricultura, extrativismo e turismo rural",
-        "A presença exclusiva de lavouras"
+        "Mudou apenas a vista do lugar.",
+        "Transformou a paisagem e facilitou a circulação de pessoas e produtos.",
+        "Alterou a longitude das comunidades.",
+        "Eliminou as ligações entre as comunidades."
       ],
       1,
-      "Ruralidades incluem diferentes trabalhos e modos de viver no campo."
+      "A construção muda a paisagem e também a forma como as pessoas circulam e se relacionam."
     ],
     [
-      "O que pode ocorrer quando a chuva cai sobre solo sem vegetação?",
+      "Uma família cultiva mandioca, uma fábrica transforma a raiz em farinha e um mercado vende o produto. Qual é a ordem dos setores?",
       [
-        "A chuva deixa de escoar",
-        "A água carrega partículas e pode causar erosão",
-        "O solo fica sempre mais protegido"
-      ],
-      1,
-      "A vegetação protege o solo. Sem essa cobertura, a água pode levar mais partículas."
-    ],
-    [
-      "O que é assoreamento?",
-      [
-        "O aumento da vegetação nas margens",
-        "A retirada controlada de água para irrigação",
-        "O acúmulo de sedimentos no leito de um rio"
+        "Terciário, secundário e primário.",
+        "Primário, terciário e secundário.",
+        "Primário, secundário e terciário.",
+        "Secundário, primário e terciário."
       ],
       2,
-      "Areia e terra transportadas pela água podem se depositar e deixar trechos mais rasos."
+      "Cultivo é produção primária, fabricação é transformação industrial e venda é comércio."
     ],
     [
-      "Que medida ajuda a proteger as margens de um igarapé?",
+      "Uma fazenda cria gado solto em área ampla de pastagem, com menor investimento por hectare. Qual sistema o exemplo descreve?",
       [
-        "Retirar a vegetação da margem",
-        "Descartar restos de obra perto da água",
-        "Preservar a mata ciliar"
-      ],
-      2,
-      "As raízes ajudam a estabilizar as margens e a conter sedimentos."
-    ],
-    [
-      "Por que áreas asfaltadas podem agravar alagamentos?",
-      [
-        "Porque fazem a chuva cair com mais força",
-        "Porque aumentam a infiltração da água",
-        "Porque dificultam a infiltração e aumentam o escoamento superficial"
-      ],
-      2,
-      "A água tem menos espaço para entrar no solo e se concentra mais depressa nas ruas e na drenagem."
-    ],
-    [
-      "Uma comunidade quer proteger o manguezal urbano. Qual ação ajuda?",
-      [
-        "Aterrar parte do mangue para guardar lixo",
-        "Lançar esgoto no canal",
-        "Coletar resíduos e tratar o esgoto antes do descarte"
-      ],
-      2,
-      "Essas medidas reduzem a poluição da água e ajudam a preservar o habitat."
-    ],
-    [
-      "Qual conjunto de ações ajuda a enfrentar alagamentos e cuidar de um córrego urbano?",
-      [
-        "Asfaltar todas as áreas livres e retirar árvores",
-        "Canalizar o lixo para a rede pluvial e pavimentar as margens",
-        "Criar áreas permeáveis, preservar as margens e manter a drenagem"
-      ],
-      2,
-      "A infiltração reduz o volume que chega às ruas, e a proteção das margens e a drenagem ajudam a lidar com a água da chuva."
-    ]
-  ],
-  "mixed": [
-    [
-      "Qual movimento a Terra faz em torno do próprio eixo?",
-      [
-        "Rotação",
-        "Translação",
-        "Órbita da Lua"
+        "Pecuária extensiva.",
+        "Pecuária intensiva.",
+        "Extrativismo mineral.",
+        "Agricultura intensiva."
       ],
       0,
-      "A rotação é o giro da Terra em torno do eixo que passa pelos polos."
+      "A pecuária extensiva costuma utilizar grandes áreas, com menor concentração de animais e de recursos por hectare."
     ],
     [
-      "Qual situação mostra o trabalho transformando o espaço geográfico?",
+      "Um agricultor alterna feijão e milho na mesma área em diferentes safras. Qual prática ele adotou?",
       [
-        "Uma comunidade constrói um mercado junto ao porto",
-        "O Sol ilumina as ruas pela manhã",
-        "A Lua muda de fase"
+        "Monocultura permanente.",
+        "Conurbação.",
+        "Impermeabilização.",
+        "Rotação de culturas."
+      ],
+      3,
+      "A rotação de culturas alterna espécies ao longo do tempo e pode ajudar a conservar o solo e quebrar ciclos de pragas."
+    ],
+    [
+      "Após a retirada da vegetação às margens de um igarapé, a chuva carregou terra para a água. O acúmulo desse material no leito é chamado de quê?",
+      [
+        "Inversão térmica.",
+        "Assoreamento.",
+        "Infiltração.",
+        "Urbanização."
+      ],
+      1,
+      "A erosão remove e transporta o solo. Quando os sedimentos se acumulam no leito, ocorre assoreamento."
+    ],
+    [
+      "Moradores de uma cidade pequena vão a uma cidade próxima para estudar e usar serviços de saúde. O que isso demonstra?",
+      [
+        "Que as cidades formam uma única área construída.",
+        "Que as duas têm a mesma influência regional.",
+        "Que há fluxos de pessoas e serviços na rede urbana.",
+        "Que ocorreu rotação de culturas."
+      ],
+      2,
+      "As cidades fazem parte de uma rede porque se conectam por fluxos e oferecem serviços complementares."
+    ],
+    [
+      "Dois municípios crescem até que suas áreas construídas se encontrem. Qual processo ocorreu?",
+      [
+        "Conurbação.",
+        "Assoreamento.",
+        "Êxodo rural.",
+        "Reciclagem."
       ],
       0,
-      "A construção modifica a paisagem e a forma de circular e vender produtos."
+      "A conurbação é a continuidade física entre áreas urbanizadas de municípios vizinhos."
     ],
     [
-      "Por que o dia dá lugar à noite em Salinópolis?",
+      "Para onde devem ir os rejeitos que sobraram após a separação de materiais recicláveis e compostáveis?",
       [
-        "A rotação leva a cidade para o lado menos iluminado da Terra",
-        "A Terra dá uma volta completa ao redor do Sol a cada dia",
-        "A Lua cobre o Sol todas as noites"
+        "Um terreno baldio.",
+        "Um córrego canalizado.",
+        "Um lixão a céu aberto.",
+        "Um aterro sanitário."
       ],
-      0,
-      "Ao girar, a Terra leva o lugar para o lado voltado para longe do Sol."
+      3,
+      "O aterro sanitário é preparado para receber rejeitos e controlar o chorume e os gases."
     ],
     [
-      "Qual exemplo mostra uma relação entre campo e cidade?",
+      "Em uma tarde ensolarada, uma avenida com pouco verde está mais quente que um parque próximo. Que característica ajuda a explicar a diferença?",
       [
-        "Produtores rurais levam farinha a uma feira urbana",
-        "Todos os alimentos são produzidos nas cidades",
-        "O campo só usa o que produz"
-      ],
-      0,
-      "A produção rural abastece a feira, que conecta produtores e consumidores."
-    ],
-    [
-      "Quanto dura aproximadamente uma volta da Terra ao redor do Sol?",
-      [
-        "Um mês",
-        "Um ano",
-        "Um dia"
+        "A avenida está em outro fuso horário.",
+        "Asfalto e concreto aquecem, e há menos sombra e vegetação na avenida.",
+        "O parque recebe luz de outra estrela.",
+        "A avenida fica mais perto do Equador que o parque."
       ],
       1,
-      "A translação dura cerca de 365 dias e 6 horas."
+      "As superfícies construídas absorvem e liberam calor. Árvores fornecem sombra e contribuem para o resfriamento."
     ],
     [
-      "O que mostra que o campo tem atividades variadas?",
+      "Em um dia com inversão térmica, por que os poluentes podem ficar concentrados perto do chão?",
       [
-        "A falta de circulação de pessoas",
-        "A presença de agricultura, extrativismo e turismo rural",
-        "A presença exclusiva de lavouras"
-      ],
-      1,
-      "Ruralidades incluem diferentes trabalhos e modos de viver no campo."
-    ],
-    [
-      "O que explica a existência das estações do ano?",
-      [
-        "A sombra da Lua durante a maior parte do ano",
-        "A inclinação do eixo da Terra combinada com a translação",
-        "O giro diário da Terra sozinho"
-      ],
-      1,
-      "A inclinação e a translação mudam o ângulo dos raios solares e a duração da luz do dia em cada região ao longo do ano."
-    ],
-    [
-      "O que pode ocorrer quando a chuva cai sobre solo sem vegetação?",
-      [
-        "A chuva deixa de escoar",
-        "A água carrega partículas e pode causar erosão",
-        "O solo fica sempre mais protegido"
-      ],
-      1,
-      "A vegetação protege o solo. Sem essa cobertura, a água pode levar mais partículas."
-    ],
-    [
-      "Quando começa o verão astronômico no Hemisfério Sul, qual estação começa no Norte?",
-      [
-        "Verão",
-        "Primavera",
-        "Inverno"
+        "O lixo passa a produzir oxigênio.",
+        "O ar frio próximo ao solo sobe com mais facilidade.",
+        "Uma camada de ar mais quente acima do ar frio dificulta a dispersão vertical.",
+        "O vento fica mais forte e empurra a poluição para cima."
       ],
       2,
-      "No mesmo solstício, o Norte recebe luz menos diretamente e tem dias mais curtos."
-    ],
-    [
-      "O que é assoreamento?",
-      [
-        "O aumento da vegetação nas margens",
-        "A retirada controlada de água para irrigação",
-        "O acúmulo de sedimentos no leito de um rio"
-      ],
-      2,
-      "Areia e terra transportadas pela água podem se depositar e deixar trechos mais rasos."
-    ],
-    [
-      "Em qual evento dia e noite duram aproximadamente o mesmo tempo?",
-      [
-        "Solstício de verão",
-        "Solstício de inverno",
-        "Equinócio"
-      ],
-      2,
-      "No equinócio, dia e noite têm aproximadamente a mesma duração."
-    ],
-    [
-      "Que medida ajuda a proteger as margens de um igarapé?",
-      [
-        "Retirar a vegetação da margem",
-        "Descartar restos de obra perto da água",
-        "Preservar a mata ciliar"
-      ],
-      2,
-      "As raízes ajudam a estabilizar as margens e a conter sedimentos."
-    ],
-    [
-      "Se a Terra gira 360° em cerca de 24 horas, quanto ela gira em uma hora no modelo escolar?",
-      [
-        "24°",
-        "30°",
-        "15°"
-      ],
-      2,
-      "Divida 360 por 24. O resultado é 15 graus por hora."
-    ],
-    [
-      "Por que áreas asfaltadas podem agravar alagamentos?",
-      [
-        "Porque fazem a chuva cair com mais força",
-        "Porque aumentam a infiltração da água",
-        "Porque dificultam a infiltração e aumentam o escoamento superficial"
-      ],
-      2,
-      "A água tem menos espaço para entrar no solo e se concentra mais depressa nas ruas e na drenagem."
-    ],
-    [
-      "Em Belém (UTC−3) são 14h. Que horas são em uma cidade UTC−4 no mesmo instante?",
-      [
-        "18h",
-        "15h",
-        "13h"
-      ],
-      2,
-      "O destino está uma hora atrás, pois (−4) − (−3) = −1."
-    ],
-    [
-      "Uma comunidade quer proteger o manguezal urbano. Qual ação ajuda?",
-      [
-        "Aterrar parte do mangue para guardar lixo",
-        "Lançar esgoto no canal",
-        "Coletar resíduos e tratar o esgoto antes do descarte"
-      ],
-      2,
-      "Essas medidas reduzem a poluição da água e ajudam a preservar o habitat."
-    ],
-    [
-      "São 23h em Belém (UTC−3). Que horas são num lugar em UTC+1?",
-      [
-        "19h do mesmo dia",
-        "0h do dia seguinte",
-        "3h do dia seguinte"
-      ],
-      2,
-      "A diferença é de quatro horas. Ao somar quatro horas a 23h, o relógio passa pela meia-noite."
-    ],
-    [
-      "Qual conjunto de ações ajuda a enfrentar alagamentos e cuidar de um córrego urbano?",
-      [
-        "Asfaltar todas as áreas livres e retirar árvores",
-        "Canalizar o lixo para a rede pluvial e pavimentar as margens",
-        "Criar áreas permeáveis, preservar as margens e manter a drenagem"
-      ],
-      2,
-      "A infiltração reduz o volume que chega às ruas, e a proteção das margens e a drenagem ajudam a lidar com a água da chuva."
+      "Com o ar frio preso sob uma camada mais quente, a mistura vertical diminui e os poluentes se acumulam perto da superfície."
     ]
   ]
 };
+
+
+quizModes.mixed = [...quizModes["8"], ...quizModes["9"]];
+
+const hourInput = document.querySelector("#hora-belem");
+const destination = document.querySelector("#destino");
+const output = document.querySelector("#hora-destino");
+
+function updateTime() {
+  if (hourInput.value === "" || !hourInput.validity.valid) {
+    output.textContent = "Digite uma hora inteira de 0 a 23.";
+    return;
+  }
+  const difference = Number(destination.value) + 3;
+  const hour = Number(hourInput.value) + difference;
+  const day = hour < 0 ? "do dia anterior" : hour >= 24 ? "do dia seguinte" : "do mesmo dia";
+  const sign = difference < 0 ? "−" : "+";
+  output.textContent = `${hourInput.value}h ${sign} ${Math.abs(difference)}h = ${(hour + 24) % 24}h ${day}.`;
+}
+
+hourInput.addEventListener("input", updateTime);
+destination.addEventListener("change", updateTime);
+updateTime();
 
 const quiz = document.querySelector("#quiz");
 const answers = [];
