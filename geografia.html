@@ -46,11 +46,59 @@
   <p>Como a Terra gira 360° em cerca de 24 horas, cada hora corresponde a 15° no modelo teórico. Os limites dos fusos oficiais podem acompanhar fronteiras. Em exercícios, compare os valores UTC: subtraia o fuso da origem e some o do destino. Se passar da meia-noite, ajuste a data.</p>
   <details><summary>Se em Belém (UTC−3) são 21h, que horas são numa cidade em UTC+1?</summary><p>Some 4 horas, pois (+1) − (−3) = 4. O resultado é 1h do dia seguinte.</p></details>
 </details>
-<details>
+<details id="zonas-termicas">
   <summary>Zonas térmicas e estações no Brasil</summary>
-  <p>A zona tropical fica entre os trópicos e recebe luz mais direta durante boa parte do ano. As zonas temperadas ficam entre os trópicos e os círculos polares. Nelas, a temperatura e a duração do dia costumam variar mais entre verão e inverno. Nas zonas polares, os raios chegam mais inclinados e a duração do dia pode variar muito.</p>
-  <p>Em Belém e Salinópolis, perto do Equador, costuma ser mais fácil perceber a mudança nas chuvas do que na duração do dia. Em boa parte do Sul do Brasil, a diferença de temperatura entre verão e inverno é mais marcante.</p>
-  <details><summary>Por que a distância até o Sol não explica as estações?</summary><p>Os hemisférios estão praticamente à mesma distância do Sol, mas têm estações opostas. A inclinação do eixo e a translação explicam essa diferença de iluminação.</p></details>
+  <h3>1. Por que a luz aquece mais alguns lugares?</h3>
+  <p>Imagine apontar uma lanterna para uma mesa. Se você apontar de cima para baixo, verá uma mancha pequena e brilhante. Se inclinar a lanterna, a mancha ficará mais comprida. A mesma luz se espalha por uma área maior.</p>
+  <figure style="margin: 1rem 0">
+    <svg viewBox="0 0 360 140" role="img" aria-label="Feixe direto ilumina um trecho pequeno. Feixe inclinado ilumina um trecho maior." style="display:block;width:100%;max-width:520px">
+      <rect width="360" height="140" rx="12" fill="#0b2030"/>
+      <path d="M69 24 L97 24 L97 103 L69 103 Z M202 39 L249 11 L302 103 L238 103 Z" fill="#ffe088" opacity=".8"/>
+      <path d="M26 103 H143 M209 103 H334" stroke="#c6d8e2" stroke-width="2"/>
+      <path d="M69 103 H97" stroke="#ffdb72" stroke-width="5"/>
+      <path d="M238 103 H302" stroke="#ffdb72" stroke-width="5"/>
+      <g fill="#fff" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">
+        <text x="83" y="128">Luz direta</text><text x="268" y="128">Luz inclinada</text>
+      </g>
+    </svg>
+    <figcaption>Quando os raios do Sol chegam mais inclinados, a energia se espalha mais e cada pedaço do chão recebe menos.</figcaption>
+  </figure>
+  <h3>2. Onde ficam as zonas térmicas?</h3>
+  <p>O Equador é a linha imaginária que divide a Terra em Hemisfério Norte e Hemisfério Sul. Os trópicos e os círculos polares também são linhas imaginárias. Juntas, elas ajudam a localizar as faixas que recebem luz solar de formas diferentes.</p>
+  <figure style="margin: 1rem 0">
+    <svg viewBox="0 0 360 230" role="img" aria-label="Do polo norte ao polo sul: zona polar, temperada, tropical com o Equador ao centro, temperada e polar." style="display:block;width:100%;max-width:520px">
+      <defs><clipPath id="geografia-globo"><circle cx="105" cy="115" r="98"/></clipPath></defs>
+      <g clip-path="url(#geografia-globo)">
+        <rect x="7" y="17" width="196" height="196" fill="#a7d8ed"/>
+        <path d="M7 43 H203 V187 H7 Z" fill="#80c797"/>
+        <path d="M7 76 H203 V154 H7 Z" fill="#ffd574"/>
+        <path d="M7 43 H203 M7 76 H203 M7 154 H203 M7 187 H203" stroke="#365265" stroke-width="1"/>
+        <path d="M7 115 H203" stroke="#644d22" stroke-dasharray="5 4"/>
+      </g>
+      <g fill="#fff" font-family="system-ui,sans-serif" font-size="15">
+        <text x="216" y="35">Polar Norte</text><text x="216" y="64">Temperada Norte</text>
+        <text x="216" y="103">Tropical</text><text x="216" y="120">↤ Equador</text>
+        <text x="216" y="176">Temperada Sul</text><text x="216" y="206">Polar Sul</text>
+      </g>
+    </svg>
+    <figcaption>Esquema das cinco faixas. A zona tropical fica entre os trópicos. Cada zona temperada vai de um trópico a um círculo polar. As zonas polares ficam dos círculos polares até os polos.</figcaption>
+  </figure>
+  <p><strong>Tropical:</strong> a luz costuma chegar mais direta. <strong>Temperadas:</strong> o ângulo da luz e as horas de claridade variam mais ao longo do ano. <strong>Polares:</strong> a luz geralmente chega bem inclinada e, em alguns lugares, há períodos em que o Sol não nasce ou não se põe.</p>
+  <h3>3. Por que existem estações do ano?</h3>
+  <p>A Terra dá uma volta ao redor do Sol em cerca de um ano. Durante essa volta, seu eixo continua inclinado e aponta quase na mesma direção. Assim, em uma parte da órbita, o Hemisfério Sul fica mais voltado para o Sol. A luz chega mais diretamente e há mais horas de claridade. É verão no Sul e inverno no Norte. Cerca de seis meses depois, os papéis se invertem.</p>
+  <p><strong>No Brasil:</strong> perto do Equador, em Macapá (AP), as horas de claridade mudam pouco ao longo do ano e a diferença entre meses mais chuvosos e menos chuvosos costuma ser mais fácil de perceber. Em Porto Alegre (RS), na zona temperada sul, o inverno tende a ser bem mais frio que o verão e os dias de inverno são mais curtos. As duas cidades passam pelo ciclo das estações.</p>
+  <details>
+    <summary>Se fosse a distância até o Sol, por que seria verão em um hemisfério e inverno no outro?</summary>
+    <p>Os dois hemisférios estão praticamente à mesma distância do Sol naquele momento. O que muda é o ângulo dos raios e o tempo de iluminação em cada hemisfério, por causa da inclinação do eixo da Terra durante a translação.</p>
+  </details>
+  <h3>Vídeos para assistir</h3>
+  <ul>
+    <li><a href="https://www.youtube.com/watch?v=hrE7Yj3P5Oc" target="_blank" rel="noopener noreferrer">As zonas térmicas da Terra</a>. Pause e tente apontar a zona tropical e as duas zonas temperadas no desenho acima.</li>
+    <li><a href="https://www.youtube.com/watch?v=_4Zvpb-QczQ" target="_blank" rel="noopener noreferrer">Como ocorrem as estações do ano? · Prof. Silvester</a>. Observe como a inclinação do eixo muda a iluminação em cada hemisfério ao longo da volta da Terra.</li>
+  </ul>
+  <h3>Responda antes de abrir</h3>
+  <details><summary>Em qual posição a lanterna espalha a luz por uma área maior?</summary><p>Na posição inclinada. A mancha fica mais alongada porque o feixe chega de lado.</p></details>
+  <details><summary>Se é verão no Hemisfério Sul, qual é a estação no Norte?</summary><p>Inverno. Nessa época, o Norte recebe luz mais inclinada e, em geral, tem menos horas de claridade.</p></details>
 </details>
 <details>
   <summary>Fusos do Brasil e Linha Internacional de Mudança de Data</summary>
